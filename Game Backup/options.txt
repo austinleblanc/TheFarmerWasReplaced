@@ -48,4 +48,5 @@ volume = 0.5
 window docking = enabled
 sfx limit = 50
 volume damping = 0.98
-activeSave = Save1
+activeSave = Save2
+code example play pressed = 1
