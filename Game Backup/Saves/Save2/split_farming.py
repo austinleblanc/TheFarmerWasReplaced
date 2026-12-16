@@ -1,4 +1,5 @@
 clear()
+crops = [Entities.Carrot, Entities.Bush, Entities.Pumpkin, None]
 while True:
 	for i in range(get_world_size()):
 		for j in range(get_world_size()):
