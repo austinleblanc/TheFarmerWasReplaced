@@ -1,3 +1,4 @@
+from pumpkins_v2 import fix_bad_pumpkins
 clear()
 good_pumpkins = 0
 while True:
@@ -16,7 +17,8 @@ while True:
 				plant(Entities.Pumpkin)
 			move(North)
 		move(East)
-	if good_pumpkins == get_world_size() ** 2:
-		harvest()
-	good_pumpkins = 0
+	fix_bad_pumpkins()
+	#if good_pumpkins == get_world_size() ** 2:
+#		harvest()
+	#good_pumpkins = 0
 

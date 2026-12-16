@@ -1,5 +1,6 @@
-for _ in range(get_world_size()):
+def harvest_all():
 	for _ in range(get_world_size()):
-		harvest()
-		move(North)
-	move(East)
+		for _ in range(get_world_size()):
+			harvest()
+			move(North)
+		move(East)

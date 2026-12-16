@@ -1,5 +1,5 @@
-good_pumpkins = 0
-while True:
+def fix_bad_pumpkins():
+
 	for _ in range(get_world_size()):
 		for _ in range(get_world_size()):
 			if get_ground_type() != Grounds.Soil:
@@ -11,4 +11,3 @@ while True:
 			move(North)
 		move(East)
 	harvest()
-	good_pumpkins = 0
